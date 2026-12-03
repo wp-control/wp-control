@@ -1,22 +1,8 @@
-![ALEXEY.EXE — an animated 8-bit boot screen](./alexey-boot.gif)
+![Alexey's Linux terminal booting to a shell prompt](./alexey-boot.gif)
 
-## `> whoami`
-
+**alexey@linux:~$ whoami**  
 Hi, I'm Alexey. I'm a CTO and full-stack developer.
 
-## `> stack --check`
+**alexey@linux:~$ cat stack**
 
-```text
-PHP              ........ OK
-MySQL / Redis    ........ OK
-Next.js / Node   ........ OK
-```
-
-## `> ls ~/projects`
-
-## `> status`
-
-```text
-READY.
-NO TASK DETECTED.
-```
+![PHP, AI, MySQL, Redis, Next.js, and Node.js](./pixel-stack.png)
