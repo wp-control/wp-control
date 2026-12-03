@@ -1,4 +1,4 @@
-![Alexey's Linux terminal booting to a shell prompt](./alexey-boot(1).gif)
+![Alexey's Linux terminal booting to a shell prompt](./alexey-boot.gif)
 
 **alexey@linux:~$ whoami**  
 Hi, I'm Alexey. I'm a CTO and full-stack developer.
